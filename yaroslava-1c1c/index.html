@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ярослава · сайт, бот и ролики — предложение</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&subset=cyrillic&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0c0b;--ink2:#171513;--ink3:#221f1c;--ivory:#f4eee4;--ivory2:#e9e0d1;--gold:#c9a66b;--gold2:#e2c48e;--wine:#7e1f2a;--mut:#a39a8c;--line:rgba(244,238,228,.12);--tg:#2aabee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ivory);font-family:Manrope,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+h2{font-size:clamp(36px,4.6vw,58px);line-height:1.04;letter-spacing:-.4px;margin-top:10px}
+h2 em,h1 em{font-style:italic;color:var(--gold2)}
+p.lead{color:var(--ivory2);font-weight:300;font-size:17px;max-width:680px;margin-top:16px}
+section{padding:100px 0;border-top:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:40px;font-weight:600;font-size:14.5px;text-decoration:none;transition:.25s;cursor:pointer;border:1px solid var(--gold);font-family:inherit}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.gold:hover{background:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--ivory);border-color:rgba(244,238,228,.35)}
+
+/* hero */
+.hero{min-height:92vh;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;padding:80px 0 60px}
+.hero h1{font-size:clamp(50px,6.6vw,96px);line-height:.95;letter-spacing:-1px;margin:20px 0 24px}
+.hero .from{font-size:14px;color:var(--mut);margin-top:30px}
+.parts{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
+.parts a{text-decoration:none;border:1px solid var(--line);border-radius:40px;padding:10px 18px;font-size:14px;color:var(--ivory2);transition:.2s}
+.parts a:hover{border-color:var(--gold);color:var(--gold2)}
+.hero .ph{position:relative;height:620px}
+.hero .ph img{position:absolute;object-fit:cover;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.hero .ph .a{width:78%;height:86%;right:0;top:0}
+.hero .ph .b{width:46%;height:42%;left:0;bottom:0;border:8px solid var(--ink)}
+
+/* seen */
+.seen{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:50px}
+.s{border:1px solid var(--line);border-radius:6px;padding:28px;background:var(--ink2)}
+.s .k{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.s.minus .k{color:#d27b84}
+.s h3{font-size:27px;line-height:1.15;margin:8px 0 8px}
+.s p{font-size:15px;color:var(--mut)}
+.chart{margin-top:40px;border:1px solid var(--line);border-radius:6px;padding:30px;background:var(--ink2)}
+.chart h3{font-size:26px}
+.chart .sub{font-size:14px;color:var(--mut);margin-top:2px}
+.bars{margin-top:22px;display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:220px 1fr 70px;align-items:center;gap:14px;font-size:14px}
+.bar .t{height:26px;border-radius:3px;background:var(--ink3);position:relative;overflow:hidden}
+.bar .t i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--gold);width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.bar.low .t i{background:#5c554c}
+.bar b{text-align:right;font-weight:600}
+.bar span{color:var(--ivory2)}
+.chart .note{margin-top:16px;font-size:13px;color:var(--mut)}
+
+/* part header */
+.phead{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start}
+.pnum{font-family:"Cormorant Garamond",serif;font-size:110px;line-height:.8;color:var(--gold);opacity:.9}
+
+/* site part */
+.sitebox{margin-top:46px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.browser{border-radius:10px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.5);background:var(--ink2)}
+.browser .bar0{display:flex;gap:6px;align-items:center;padding:10px 14px;background:#1d1b18;border-bottom:1px solid var(--line)}
+.browser .bar0 i{width:10px;height:10px;border-radius:50%;background:#3a3631}
+.browser .bar0 span{margin-left:12px;font-size:12px;color:var(--mut);background:#12110f;border-radius:20px;padding:4px 14px}
+.browser iframe{width:100%;height:520px;border:0;display:block;background:var(--ink)}
+.list{display:grid;gap:14px}
+.list div{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:var(--ivory2)}
+.list div::before{content:"";flex:none;width:18px;height:1px;background:var(--gold);margin-top:12px}
+
+/* bot part */
+.botbox{margin-top:46px;display:grid;grid-template-columns:380px 1fr;gap:50px;align-items:start}
+.phone{width:360px;border-radius:44px;background:#000;padding:12px;box-shadow:0 30px 70px rgba(0,0,0,.6),inset 0 0 0 2px #2b2723;margin:0 auto}
+.screen{border-radius:34px;overflow:hidden;background:#0f1a24;height:640px;display:flex;flex-direction:column}
+.tghead{background:#17212b;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.tghead .av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--wine),var(--gold));display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:20px;color:#fff}
+.tghead b{display:block;font-size:14.5px;color:#fff}
+.tghead span{font-size:12px;color:#6d8aa3}
+.chat{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column;gap:8px;background:#0e1621 radial-gradient(circle at 30% 20%,rgba(42,171,238,.05),transparent 60%)}
+.msg{max-width:84%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.4;animation:pop .3s ease;white-space:pre-line}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.msg.in{background:#182533;color:#e9eef3;align-self:flex-start;border-bottom-left-radius:4px}
+.msg.out{background:#2b5278;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.msg small{display:block;font-size:10.5px;opacity:.55;text-align:right;margin-top:2px}
+.kb{display:grid;gap:6px;align-self:stretch;animation:pop .3s ease}
+.kb button{background:#22303f;border:0;border-radius:10px;color:#8cc8f2;font-weight:600;font-size:13.5px;padding:10px;cursor:pointer;font-family:inherit;transition:.15s}
+.kb button:hover{background:#2b3c4e}
+.typing{align-self:flex-start;background:#182533;border-radius:14px;padding:10px 14px;display:flex;gap:4px}
+.typing i{width:6px;height:6px;border-radius:50%;background:#6d8aa3;animation:bl 1s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes bl{50%{opacity:.2}}
+.inp{background:#17212b;padding:12px 16px;font-size:13px;color:#56697c}
+.restart{display:block;margin:14px auto 0;background:none;border:1px solid var(--line);color:var(--mut);border-radius:30px;padding:8px 18px;cursor:pointer;font-family:inherit;font-size:13px}
+.flow{display:grid;gap:0}
+.fs{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);opacity:.35;transition:.4s}
+.fs.on{opacity:1}
+.fs .d{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:20px;color:var(--gold2);transition:.4s}
+.fs.on .d{background:var(--gold);color:var(--ink)}
+.fs b{display:block;font-size:16px}
+.fs span{font-size:14px;color:var(--mut)}
+.honest{margin-top:30px;border-left:2px solid var(--wine);background:var(--ink2);padding:22px 24px;border-radius:0 6px 6px 0}
+.honest b{display:block;font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:500;margin-bottom:6px}
+.honest p{font-size:14.5px;color:var(--ivory2)}
+.honest p+p{margin-top:8px}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.rooms div{background:var(--ink3);border-radius:6px;padding:14px 16px;font-size:13.5px;color:var(--ivory2)}
+.rooms b{display:block;font-family:Manrope;font-size:14.5px;color:var(--ivory);margin-bottom:2px}
+
+/* reels */
+.reels{margin-top:46px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.reel{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--ink2);display:flex;flex-direction:column}
+.reel .cov{position:relative;aspect-ratio:9/11;overflow:hidden}
+.reel .cov img{width:100%;height:100%;object-fit:cover;filter:brightness(.72)}
+.reel .cov .hook{position:absolute;left:18px;right:18px;top:22px;font-family:"Cormorant Garamond",serif;font-size:30px;line-height:1.05;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.reel .cov .endc{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(13,12,11,.72);backdrop-filter:blur(6px);border-radius:6px;padding:10px 12px;font-size:12.5px;color:var(--ivory2)}
+.reel .cov .endc b{color:var(--gold2)}
+.reel .body{padding:22px 22px 26px}
+.reel .body .k{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.reel .body h3{font-size:26px;margin:6px 0 10px}
+.reel ol{padding-left:18px;font-size:14px;color:var(--ivory2);display:grid;gap:6px}
+.reel ol li::marker{color:var(--gold)}
+
+/* plan */
+.weeks{margin-top:46px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.wk{padding:30px 26px;border-right:1px solid var(--line)}
+.wk:last-child{border-right:0}
+.wk .k{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.wk h3{font-size:28px;margin:6px 0 12px}
+.wk ul{list-style:none;display:grid;gap:8px;font-size:14.5px;color:var(--ivory2)}
+.wk li::before{content:"— ";color:var(--gold)}
+.need{margin-top:26px;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.need div{background:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:18px;font-size:14px;color:var(--ivory2)}
+.need b{display:block;font-size:24px;font-family:"Cormorant Garamond",serif;color:var(--gold2);margin-bottom:4px}
+
+.final{text-align:center;padding:110px 0 80px}
+.final h2{max-width:820px;margin:10px auto 0}
+.final p{color:var(--ivory2);margin:18px auto 30px;max-width:620px;font-weight:300}
+footer{padding:26px 0 40px;text-align:center;font-size:12.5px;color:var(--mut);border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero,.sitebox,.botbox{grid-template-columns:1fr}
+  .hero{min-height:0;padding-top:60px}
+  .hero .ph{height:440px}
+  .seen,.reels,.weeks,.rooms{grid-template-columns:1fr}
+  .wk{border-right:0;border-bottom:1px solid var(--line)}
+  .need{grid-template-columns:1fr 1fr}
+  .phead{grid-template-columns:1fr;gap:6px}
+  .pnum{font-size:70px}
+  .bar{grid-template-columns:130px 1fr 56px;font-size:12.5px}
+  section{padding:76px 0}
+}
+@media (max-width:420px){
+  .wrap{padding:0 18px}
+  .phone{width:100%;max-width:350px}
+  .screen{height:600px}
+  .need{grid-template-columns:1fr}
+  .browser iframe{height:440px}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header class="hero">
+  <div class="reveal">
+    <div class="eyebrow">Предложение · январь 2027</div>
+    <h1>Ярослава, чтобы ученики <em>находили тебя сами</em></h1>
+    <p class="lead">Я посмотрел твой Instagram, анкеты и выступления. Собрал, как это можно упаковать: свой сайт с записью, помощник в Telegram, который сам отвечает и подбирает класс, и ролики, которые приводят новых учеников.</p>
+    <div class="parts"><a href="#site">01 · Сайт</a><a href="#bot">02 · Бот в Telegram</a><a href="#reels">03 · Ролики</a><a href="#plan">Как запускаем</a></div>
+    <div class="from">Подготовил Павел</div>
+  </div>
+  <div class="ph reveal"><img class="a" src="img/petrof.jpg" alt=""><img class="b" src="img/hands.jpg" alt=""></div>
+</header>
+</div>
+
+<section><div class="wrap">
+  <div class="eyebrow reveal">Что я увидел</div>
+  <h2 class="reveal">Уровень у тебя <em>выше</em>, чем выглядит снаружи</h2>
+  <div class="seen">
+    <div class="s reveal"><div class="k">Сильное</div><h3>Консерватория, Филармония, сцена</h3><p>Аспирантура, концерты в Малом зале, солистка Premier Orchestra, свои песни. Это выше обычного репетитора, но пока это видно только тем, кто уже тебя знает.</p></div>
+    <div class="s reveal"><div class="k">Сильное</div><h3>Ролики за роялем работают</h3><p>Видео за роялем в красивом зале собирают в 5–10 раз больше просмотров, чем остальные. Готовый формат для рекламы уроков.</p></div>
+    <div class="s minus reveal"><div class="k">Что мешает</div><h3>Нет своего сайта</h3><p>Человеку из рекламы или поиска некуда перейти, чтобы понять, кто ты, сколько стоит и как записаться. Анкета на сайте репетиторов есть, но без отзывов.</p></div>
+    <div class="s minus reveal"><div class="k">Что мешает</div><h3>Всё вручную</h3><p>Ответить, узнать возраст и цель, найти время, найти свободный класс, напомнить. Каждый новый ученик — это вечер переписки.</p></div>
+  </div>
+  <div class="chart reveal" id="chart">
+    <h3>Просмотры твоих роликов</h3><div class="sub">Instagram @serdobolskaia, последние ролики</div>
+    <div class="bars">
+      <div class="bar"><span>Рояль Petrof, зал</span><div class="t"><i data-w="4515"></i></div><b>4 515</b></div>
+      <div class="bar"><span>Рояль, игра по нотам</span><div class="t"><i data-w="4297"></i></div><b>4 297</b></div>
+      <div class="bar"><span>Рояль, крупный план</span><div class="t"><i data-w="2680"></i></div><b>2 680</b></div>
+      <div class="bar low"><span>Вокал дома</span><div class="t"><i data-w="640"></i></div><b>640</b></div>
+      <div class="bar low"><span>Пианино дома</span><div class="t"><i data-w="388"></i></div><b>388</b></div>
+      <div class="bar low"><span>Концерт, сцена</span><div class="t"><i data-w="349"></i></div><b>349</b></div>
+    </div>
+    <div class="note">Данные со страницы профиля на 2 января 2027. Золотом — ролики за роялем в красивом зале.</div>
+  </div>
+</div></section>
+
+<section id="site"><div class="wrap">
+  <div class="phead"><div class="pnum reveal">01</div><div>
+    <div class="eyebrow reveal">Сайт-визитка</div>
+    <h2 class="reveal">Твой сайт <em>с записью на урок</em></h2>
+    <p class="lead reveal">Я уже собрал демо. Тёмный «концертный» стиль, твои фото за роялем, регалии, для кого занятия, как ты учишь, видео, цены и запись в четыре шага. Всё можно прокрутить и понажимать прямо здесь.</p>
+  </div></div>
+  <div class="sitebox">
+    <div class="browser reveal"><div class="bar0"><i></i><i></i><i></i><span>serdobolskaia · сайт</span></div><iframe src="site/" title="Демо сайта" loading="lazy"></iframe></div>
+    <div class="reveal">
+      <div class="list">
+        <div>Запись: что изучать, кто учится, где удобно, день и время</div>
+        <div>Подходит для ссылки в Instagram, рекламы и анкет репетиторов</div>
+        <div>Хорошо смотрится с телефона: с него приходит большинство людей</div>
+        <div>Тексты твоими словами, из твоих анкет. Поправим вместе</div>
+      </div>
+      <a class="btn gold" href="site/" target="_blank" style="margin-top:30px">Открыть сайт целиком</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="bot"><div class="wrap">
+  <div class="phead"><div class="pnum reveal">02</div><div>
+    <div class="eyebrow reveal">Помощник в Telegram</div>
+    <h2 class="reveal">Тебе пишут, <em>бот отвечает и записывает</em></h2>
+    <p class="lead reveal">Человек пишет тебе в Telegram, как обычно. Подключённый помощник сразу отвечает, уточняет возраст и цель, смотрит твоё расписание и свободные классы рядом, записывает и напоминает. Попробуй сам: нажимай кнопки в телефоне.</p>
+  </div></div>
+  <div class="botbox">
+    <div class="reveal">
+      <div class="phone"><div class="screen">
+        <div class="tghead"><div class="av">Я</div><div><b>Ярослава Сердобольская</b><span id="st">был(а) недавно</span></div></div>
+        <div class="chat" id="chat"></div>
+        <div class="inp">Сообщение</div>
+      </div></div>
+      <button class="restart" id="restart">↻ Начать заново</button>
+    </div>
+    <div>
+      <div class="eyebrow" style="margin-bottom:10px">Что в это время делает помощник</div>
+      <div class="flow" id="flow">
+        <div class="fs"><div class="d">1</div><div><b>Отвечает сразу</b><span>Даже если ты на уроке или на концерте. Вежливо и твоим тоном</span></div></div>
+        <div class="fs"><div class="d">2</div><div><b>Понимает запрос</b><span>Кто учится, сколько лет, фортепиано или вокал, с нуля или с опытом</span></div></div>
+        <div class="fs"><div class="d">3</div><div><b>Смотрит твоё расписание</b><span>Твой календарь: свободные окна с запасом на дорогу</span></div></div>
+        <div class="fs"><div class="d">4</div><div><b>Подбирает класс</b><span>Свободный класс с инструментом у Василеостровской или Адмиралтейской</span></div></div>
+        <div class="fs"><div class="d">5</div><div><b>Записывает и сообщает тебе</b><span>Урок в календаре, тебе приходит уведомление. Отменить можно одной кнопкой</span></div></div>
+        <div class="fs"><div class="d">6</div><div><b>Напоминает</b><span>Ученику накануне и за 2 часа: меньше пропусков и переносов</span></div></div>
+      </div>
+      <div class="honest">
+        <b>Как честно работает поиск класса</b>
+        <p>Общего расписания у музыкальных классов Петербурга нет: почти все бронируются по звонку или заявке. Поэтому выбираем 3–4 класса рядом с твоими районами и договариваемся о постоянных часах или о доступе к их онлайн-записи. Если у класса онлайн-записи нет, помощник сам отправляет заявку администратору и подтверждает ученику после ответа.</p>
+        <p>Если помощник не уверен, что ответить, он передаёт разговор тебе. Чтобы он отвечал прямо из твоего аккаунта, в Telegram есть функция «чат-боты для бизнеса»: для неё нужен Telegram Premium.</p>
+        <div class="rooms">
+          <div><b>«лады́»</b>м. Василеостровская, от 350 ₽/ч</div>
+          <div><b>«Дом музыканта»</b>у Сенной и Садовой, пианино, от 500 ₽/ч</div>
+          <div><b>Твой класс</b>где ты занимаешься сейчас</div>
+        </div>
+        <p style="margin-top:10px;font-size:12.5px;color:var(--mut)">Примеры из каталога music-class.ru. Условия, инструмент и возможность договориться нужно проверить у самих классов.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="reels"><div class="wrap">
+  <div class="phead"><div class="pnum reveal">03</div><div>
+    <div class="eyebrow reveal">Ролики</div>
+    <h2 class="reveal">«Хочешь научиться играть?» — <em>и ссылка на сайт</em></h2>
+    <p class="lead reveal">Берём формат, который у тебя уже собирает тысячи просмотров: ты за роялем в красивом зале. Добавляем простой вопрос к зрителю и приглашение на пробный урок. Снимаем серией, по 3 ролика за одну съёмку.</p>
+  </div></div>
+  <div class="reels">
+    <div class="reel reveal"><div class="cov"><img src="img/petrof.jpg" alt=""><div class="hook">Хочешь так же? Начнём с нуля</div><div class="endc">В конце: <b>«Я Ярослава, научу тебя играть. Пробный урок — по ссылке»</b></div></div>
+      <div class="body"><div class="k">Ролик 1 · Зал и рояль</div><h3>Красивый зал</h3><ol><li>5 секунд узнаваемой мелодии на рояле</li><li>Крупно руки, потом зал целиком</li><li>Вопрос на экране: «Хочешь научиться?»</li><li>Ты в кадре: приглашение на пробный урок</li></ol></div></div>
+    <div class="reel reveal"><div class="cov"><img src="img/hands.jpg" alt=""><div class="hook">Упражнение, после которого пальцы «побегут»</div><div class="endc">В конце: <b>«Больше упражнений на уроке. Запись на сайте»</b></div></div>
+      <div class="body"><div class="k">Ролик 2 · Урок за 30 секунд</div><h3>Польза</h3><ol><li>Одно упражнение, как в твоём ролике про руки</li><li>Три шага подписями на экране</li><li>«Сохрани и попробуй»</li><li>Приглашение на урок</li></ol></div></div>
+    <div class="reel reveal"><div class="cov"><img src="img/grand2.jpg" alt=""><div class="hook">Мне 35, и я впервые сел за рояль</div><div class="endc">В конце: <b>«Никогда не поздно. Пробный урок — по ссылке»</b></div></div>
+      <div class="body"><div class="k">Ролик 3 · История ученика</div><h3>До и после</h3><ol><li>Взрослый ученик в первый день (с его согласия)</li><li>Он же через 2 месяца играет пьесу</li><li>Ты коротко: как мы к этому пришли</li><li>Приглашение для взрослых с нуля</li></ol></div></div>
+  </div>
+  <p class="lead reveal" style="max-width:none;margin-top:26px;font-size:15px">Где снимать: залы с роялем в Петербурге сдаются почасово, например зал с роялем C. Bechstein в «Эглерио» — от 650 ₽ в час. Монтаж, подписи и обложки — на нашей стороне.</p>
+</div></section>
+
+<section id="plan"><div class="wrap">
+  <div class="eyebrow reveal">Как запускаем</div>
+  <h2 class="reveal">Три недели <em>до первых записей</em></h2>
+  <div class="weeks">
+    <div class="wk reveal"><div class="k">Неделя 1</div><h3>Сайт</h3><ul><li>тексты и фото вместе с тобой</li><li>цены и форматы</li><li>свой адрес сайта</li><li>ссылка в Instagram</li></ul></div>
+    <div class="wk reveal"><div class="k">Неделя 2</div><h3>Помощник</h3><ul><li>подключаем к твоему календарю</li><li>договариваемся с 3–4 классами</li><li>сценарии ответов твоим тоном</li><li>неделя теста на реальных сообщениях</li></ul></div>
+    <div class="wk reveal"><div class="k">Неделя 3</div><h3>Ролики</h3><ul><li>одна съёмка в зале с роялем</li><li>3 ролика с приглашением</li><li>публикация и ссылка на сайт</li><li>смотрим, сколько пришло заявок</li></ul></div>
+  </div>
+  <div class="eyebrow reveal" style="margin-top:50px">Что понадобится от тебя</div>
+  <div class="need">
+    <div class="reveal"><b>1</b>Фото и видео, которые тебе нравятся</div>
+    <div class="reveal"><b>2</b>Цены и форматы уроков</div>
+    <div class="reveal"><b>3</b>Где занимаешься сейчас и удобные часы</div>
+    <div class="reveal"><b>4</b>Какой календарь ведёшь</div>
+    <div class="reveal"><b>5</b>Один день на съёмку роликов</div>
+  </div>
+</div></section>
+
+<div class="final wrap">
+  <div class="eyebrow reveal">Дальше</div>
+  <h2 class="reveal">Посмотри сайт и бот. <em>Что нравится, что поменять?</em></h2>
+  <p class="reveal">Всё здесь — демо, тексты можно менять. Можно начать с одной части, например только с сайта.</p>
+  <a class="btn gold reveal" href="https://t.me/Pavel_xz" target="_blank">Написать Павлу</a>
+</div>
+<footer>Подготовлено для Ярославы Сердобольской · январь 2027 · Цифры просмотров — из открытого профиля Instagram</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.id==='chart')e.target.querySelectorAll('.t i').forEach(i=>i.style.width=(i.dataset.w/4515*100)+'%')}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+
+// bot demo
+const chat=document.getElementById('chat'),st=document.getElementById('st'),fl=[...document.querySelectorAll('.fs')];
+const wait=ms=>new Promise(r=>setTimeout(r,ms));let run=0;
+function step(n){fl.forEach((f,i)=>f.classList.toggle('on',i<n))}
+function add(cls,txt){const m=document.createElement('div');m.className='msg '+cls;m.innerHTML=txt+'<small>'+new Date().toTimeString().slice(0,5)+'</small>';chat.appendChild(m);chat.scrollTop=chat.scrollHeight;return m}
+async function bot(txt,id){const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';chat.appendChild(t);st.textContent='печатает…';chat.scrollTop=chat.scrollHeight;await wait(900+txt.length*6);if(id!==run)return;t.remove();st.textContent='в сети';add('in',txt)}
+function kb(opts,id){return new Promise(res=>{const k=document.createElement('div');k.className='kb';opts.forEach(o=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>{if(id!==run)return;k.remove();add('out',o);res(o)};k.appendChild(b)});chat.appendChild(k);chat.scrollTop=chat.scrollHeight})}
+async function demo(){const id=++run;chat.innerHTML='';step(0);st.textContent='был(а) недавно';
+  await wait(600);if(id!==run)return;add('out','Здравствуйте! Хочу записать дочку на фортепиано, ей 7 лет 🙂');
+  await bot('Здравствуйте! Я помощник Ярославы 🎹\nС радостью подберу время. Дочка уже занималась музыкой?',id);if(id!==run)return;step(1);
+  await kb(['Нет, с нуля','Да, ходила в музыкалку'],id);if(id!==run)return;step(2);
+  await bot('Отлично, первый урок будет знакомством через игру. Где вам удобнее заниматься?',id);if(id!==run)return;
+  const w=await kb(['Васильевский остров','Центр, у Адмиралтейской','Онлайн'],id);if(id!==run)return;
+  await bot('Смотрю расписание Ярославы и свободные классы рядом…',id);if(id!==run)return;step(3);await wait(700);step(4);
+  const place=w==='Онлайн'?'онлайн':(w.startsWith('Вас')?'класс у м. Василеостровская':'класс у м. Адмиралтейская');
+  await bot('Есть свободные окна:\n\nСр, 13 января · 16:00\nЧт, 14 января · 17:30\nСб, 16 января · 11:30\n\nМесто: '+place+'.',id);if(id!==run)return;
+  const t=await kb(['Ср, 13 января · 16:00','Чт, 14 января · 17:30','Сб, 16 января · 11:30'],id);if(id!==run)return;step(5);
+  await bot('Готово ✅ Записала на пробный урок:\n'+t+', '+place+'.\nАдрес и как пройти пришлю накануне, и в этот же день напомню.\n\nКак зовут дочку?',id);if(id!==run)return;
+  await wait(900);if(id!==run)return;add('out','Маша');step(6);
+  await bot('Спасибо! Ярослава будет ждать Машу 🌿',id);
+}
+document.getElementById('restart').onclick=demo;
+const bo=new IntersectionObserver(es=>{if(es[0].isIntersecting){demo();bo.disconnect()}},{threshold:.3});bo.observe(document.getElementById('chat'));
+</script>
+</body>
+</html>

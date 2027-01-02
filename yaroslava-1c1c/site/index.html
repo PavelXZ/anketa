@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ярослава Сердобольская — уроки фортепиано и вокала в Петербурге</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&subset=cyrillic&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d0c0b;--ink2:#171513;--ink3:#221f1c;--ivory:#f4eee4;--ivory2:#e9e0d1;--gold:#c9a66b;--gold2:#e2c48e;--wine:#7e1f2a;--mut:#a39a8c;--line:rgba(244,238,228,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ivory);font-family:Manrope,Arial,sans-serif;font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(38px,5vw,64px);line-height:1.02;letter-spacing:-.5px}
+h2 em{font-style:italic;color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:40px;font-weight:600;font-size:14.5px;text-decoration:none;letter-spacing:.02em;transition:.25s;cursor:pointer;border:1px solid var(--gold);font-family:inherit}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.gold:hover{background:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--ivory);border-color:rgba(244,238,228,.35)}
+.btn.ghost:hover{border-color:var(--ivory)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+nav.solid{background:rgba(13,12,11,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:22px;letter-spacing:.02em}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:30px;list-style:none;font-size:13.5px;color:var(--ivory2)}
+nav ul a{text-decoration:none;opacity:.8}
+nav ul a:hover{opacity:1;color:var(--gold2)}
+nav .btn{padding:11px 20px;font-size:13px}
+
+/* hero */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;position:relative}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:130px 56px 80px max(28px,calc((100vw - 1200px)/2 + 28px));position:relative;z-index:2}
+.hero h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(54px,7.4vw,112px);line-height:.92;letter-spacing:-1.5px;margin:22px 0 26px}
+.hero h1 i{display:block;color:var(--gold2);font-weight:400}
+.hero p.lead{font-size:18px;color:var(--ivory2);max-width:470px;font-weight:300}
+.hero .cta{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+.hero .ph{position:relative;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:contrast(1.05);transform:scale(1.04);animation:slowzoom 14s ease-out forwards}
+@keyframes slowzoom{to{transform:scale(1)}}
+.hero .ph::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(13,12,11,.15) 35%,transparent 60%),linear-gradient(0deg,var(--ink) 0%,transparent 30%);z-index:1}
+.hero .sig{position:absolute;right:36px;bottom:40px;z-index:2;text-align:right;font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--ivory2);opacity:.8}
+.keys{position:absolute;left:0;right:0;bottom:0;height:6px;background:repeating-linear-gradient(90deg,var(--ivory) 0 22px,var(--ink) 22px 24px);opacity:.08;z-index:3}
+
+/* facts */
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink2)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:34px 24px;border-right:1px solid var(--line)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:"Cormorant Garamond",serif;font-size:46px;font-weight:500;color:var(--gold2);line-height:1}
+.fact span{display:block;margin-top:8px;font-size:13.5px;color:var(--mut)}
+
+section{padding:120px 0}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.about .pics{position:relative;height:620px}
+.about .pics img{position:absolute;object-fit:cover;border-radius:4px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.about .pics .a{width:68%;height:82%;left:0;top:0}
+.about .pics .b{width:52%;height:54%;right:0;bottom:0;border:8px solid var(--ink)}
+.about p{color:var(--ivory2);font-size:17px;font-weight:300;margin-top:22px}
+.quote{margin-top:34px;padding-left:24px;border-left:1px solid var(--gold);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:27px;line-height:1.3;color:var(--ivory)}
+.creds{margin-top:34px;display:grid;gap:12px}
+.creds div{display:flex;gap:14px;align-items:baseline;font-size:15px;color:var(--ivory2)}
+.creds div::before{content:"";flex:none;width:18px;height:1px;background:var(--gold);transform:translateY(-4px)}
+
+/* for whom */
+.who{background:var(--ivory);color:var(--ink)}
+.who .eyebrow{color:var(--wine)}
+.who h2 em{color:var(--wine)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(13,12,11,.12);margin-top:60px;border:1px solid rgba(13,12,11,.12)}
+.card{background:var(--ivory);padding:36px 28px 40px;transition:.3s;min-height:330px;display:flex;flex-direction:column}
+.card:hover{background:#fff}
+.card .n{font-family:"Cormorant Garamond",serif;font-size:15px;color:var(--wine);letter-spacing:.2em}
+.card h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:31px;line-height:1.05;margin:16px 0 14px}
+.card p{font-size:14.5px;color:#4a443d}
+.card .tag{margin-top:auto;padding-top:22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8b8276}
+
+/* method */
+.method{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.steps{display:grid;gap:0;margin-top:10px}
+.step{display:grid;grid-template-columns:70px 1fr;padding:28px 0;border-bottom:1px solid var(--line)}
+.step:first-child{border-top:1px solid var(--line)}
+.step .num{font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--gold);line-height:1}
+.step h4{font-size:18px;font-weight:600;margin-bottom:6px}
+.step p{color:var(--mut);font-size:15px}
+.method .side{position:sticky;top:120px;align-self:start}
+.method .side img{width:100%;height:460px;object-fit:cover;border-radius:4px;margin-top:36px}
+
+/* stage */
+.stage{position:relative;padding:0;min-height:640px;display:flex;align-items:flex-end;overflow:hidden}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--ink) 5%,rgba(13,12,11,.55) 50%,rgba(13,12,11,.2))}
+.stage .wrap{position:relative;z-index:2;padding-bottom:90px;width:100%}
+.stage .row{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.stage .row div{border-top:1px solid var(--gold);padding-top:18px}
+.stage .row b{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:500}
+.stage .row span{font-size:14px;color:var(--ivory2)}
+
+/* videos */
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.vid{position:relative;aspect-ratio:9/13;overflow:hidden;border-radius:4px;text-decoration:none;background:var(--ink3)}
+.vid img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.vid:hover img{transform:scale(1.06)}
+.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.78),transparent 55%)}
+.vid .cap{position:absolute;left:18px;right:18px;bottom:16px;z-index:2}
+.vid .cap b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:500;line-height:1.1}
+.vid .cap span{font-size:12px;color:var(--ivory2);letter-spacing:.08em}
+.vid .play{position:absolute;top:16px;right:16px;z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.6);display:grid;place-items:center;font-size:13px;backdrop-filter:blur(6px)}
+.vhead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+
+/* prices */
+.prices{background:var(--ink2);border-top:1px solid var(--line)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.plan{border:1px solid var(--line);border-radius:6px;padding:38px 32px;display:flex;flex-direction:column;background:var(--ink)}
+.plan.hi{border-color:var(--gold);background:linear-gradient(180deg,rgba(201,166,107,.09),transparent 60%),var(--ink)}
+.plan .pt{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.plan h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;margin:10px 0 4px}
+.plan .pr{font-family:"Cormorant Garamond",serif;font-size:48px;color:var(--ivory);margin:18px 0 2px;line-height:1}
+.plan .pr small{font-family:Manrope;font-size:14px;color:var(--mut)}
+.plan ul{list-style:none;margin:22px 0 30px;display:grid;gap:10px;font-size:14.5px;color:var(--ivory2)}
+.plan li::before{content:"— ";color:var(--gold)}
+.plan .btn{margin-top:auto;justify-content:center}
+.where{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.where>div{border:1px solid var(--line);border-radius:6px;padding:22px 26px;display:flex;gap:16px;align-items:center}
+.where i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--wine);display:grid;place-items:center;font-size:15px;flex:none;color:var(--ivory);font-weight:700}
+.where b{display:block;font-size:15px}
+.where span{font-size:13px;color:var(--mut)}
+
+/* booking */
+.book{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.book>*{min-width:0}
+.book .info p{color:var(--ivory2);margin-top:20px;font-weight:300;font-size:17px}
+.book .tgline{margin-top:34px;padding:22px 24px;border:1px solid var(--line);border-radius:6px;display:flex;gap:16px;align-items:center}
+.book .tgline .ic{width:46px;height:46px;border-radius:50%;background:#2aabee;display:grid;place-items:center;flex:none}
+.book .tgline b{display:block}
+.book .tgline span{font-size:13.5px;color:var(--mut)}
+.form{background:var(--ivory);color:var(--ink);border-radius:8px;padding:38px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.prog{display:flex;gap:6px;margin-bottom:28px}
+.prog i{flex:1;height:3px;background:rgba(13,12,11,.12);border-radius:3px;transition:.3s}
+.prog i.on{background:var(--wine)}
+.q{display:none;animation:fade .45s ease}
+.q.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.q h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:32px;line-height:1.1}
+.q .hint{font-size:13.5px;color:#7b7368;margin-top:6px}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.op{border:1px solid rgba(13,12,11,.18);border-radius:6px;padding:16px 18px;cursor:pointer;transition:.2s;background:#fff;text-align:left;font-family:inherit;color:var(--ink)}
+.op:hover{border-color:var(--ink)}
+.op.sel{border-color:var(--wine);box-shadow:inset 0 0 0 1px var(--wine);background:#fbf5f3}
+.op b{display:block;font-size:15px}
+.op span{font-size:12.5px;color:#7b7368}
+.days{display:flex;gap:8px;margin-top:22px;overflow-x:auto;padding-bottom:4px}
+.day{flex:none;width:66px;border:1px solid rgba(13,12,11,.18);border-radius:6px;padding:10px 0;text-align:center;cursor:pointer;background:#fff;font-family:inherit;color:var(--ink)}
+.day small{display:block;font-size:11px;color:#7b7368;text-transform:uppercase;letter-spacing:.1em}
+.day b{font-size:20px;font-family:"Cormorant Garamond",serif}
+.day.sel{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.day.sel small{color:var(--gold2)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.slot{border:1px solid rgba(13,12,11,.18);border-radius:6px;padding:10px 0;text-align:center;font-weight:600;font-size:14px;cursor:pointer;background:#fff;font-family:inherit;color:var(--ink)}
+.slot.busy{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.slot.sel{background:var(--wine);border-color:var(--wine);color:#fff}
+.room{margin-top:16px;font-size:13.5px;color:#4a443d;background:#efe7da;border-radius:6px;padding:12px 14px;display:none}
+.room.on{display:block}
+.fld{margin-top:16px}
+.fld label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#7b7368;margin-bottom:6px}
+.fld input{width:100%;border:0;border-bottom:1px solid rgba(13,12,11,.3);background:transparent;padding:10px 0;font-size:17px;font-family:inherit;color:var(--ink);outline:none}
+.fld input:focus{border-color:var(--wine)}
+.nav2{display:flex;justify-content:space-between;align-items:center;margin-top:30px}
+.nav2 .back{background:none;border:0;font-family:inherit;color:#7b7368;cursor:pointer;font-size:14px}
+.nav2 .btn{padding:14px 26px}
+.nav2 .btn:disabled{opacity:.35;cursor:not-allowed}
+.done{text-align:center;padding:10px 0}
+.done .ok{width:74px;height:74px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font-size:32px;margin:0 auto 18px}
+.sum{margin:22px 0;text-align:left;background:#fff;border-radius:6px;padding:18px 20px;font-size:14.5px;display:grid;gap:8px}
+.sum div{display:flex;justify-content:space-between;gap:12px}
+.sum span{color:#7b7368}
+.sum b{text-align:right}
+
+/* faq */
+.faq{max-width:860px;margin:50px auto 0}
+details{border-bottom:1px solid var(--line);padding:24px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:"Cormorant Garamond",serif;font-size:26px}
+summary::after{content:"+";color:var(--gold);font-family:Manrope;font-weight:300;font-size:28px;line-height:1;transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);margin-top:12px;font-size:15.5px;max-width:720px}
+
+footer{border-top:1px solid var(--line);padding:60px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-end}
+footer .big{font-family:"Cormorant Garamond",serif;font-size:clamp(34px,4vw,52px);line-height:1}
+footer .big i{color:var(--gold2)}
+footer small{display:block;color:var(--mut);font-size:12.5px;margin-top:30px;width:100%}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  nav ul{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero .ph{order:-1;height:72vh}
+  .hero .ph::before{background:linear-gradient(0deg,var(--ink) 2%,transparent 45%)}
+  .hero .txt{padding:0 24px 60px;margin-top:-140px}
+  .hero .sig{display:none}
+  .facts .wrap{grid-template-columns:1fr 1fr;padding:0}
+  .fact:nth-child(2){border-right:0}
+  .fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .about,.method,.book{grid-template-columns:1fr;gap:50px}
+  .about .pics{height:460px}
+  .cards{grid-template-columns:1fr 1fr}
+  .vids{grid-template-columns:1fr 1fr}
+  .plans,.where,.stage .row{grid-template-columns:1fr}
+  .method .side{position:static}
+  section{padding:84px 0}
+}
+@media (max-width:560px){
+  .wrap{padding:0 20px}
+  .cards{grid-template-columns:1fr}
+  .card{min-height:0}
+  .form{padding:26px 20px}
+  .ops{grid-template-columns:1fr}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .fact{padding:24px 18px}
+  .fact b{font-size:38px}
+  nav .btn{display:none}
+  summary{font-size:22px}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <div class="logo">Ярослава <span>Сердобольская</span></div>
+  <ul><li><a href="#about">Обо мне</a></li><li><a href="#who">Кому</a></li><li><a href="#method">Как учу</a></li><li><a href="#video">Видео</a></li><li><a href="#price">Стоимость</a></li><li><a href="#faq">Вопросы</a></li></ul>
+  <a class="btn gold" href="#book">Записаться</a>
+</div></nav>
+
+<header class="hero">
+  <div class="txt">
+    <div class="eyebrow">Фортепиано · Вокал · Санкт-Петербург</div>
+    <h1>Ярослава<i>Сердобольская</i></h1>
+    <p class="lead">Пианистка и певица, выпускница Петербургской консерватории. Учу играть и петь так, чтобы вы понимали музыку, а не зубрили ноты.</p>
+    <div class="cta"><a class="btn gold" href="#book">Записаться на пробный урок</a><a class="btn ghost" href="https://t.me/yaroslava_serdobolskaia" target="_blank">Написать в Telegram</a></div>
+  </div>
+  <div class="ph"><img src="img/portrait.jpg" alt="Ярослава Сердобольская"><div class="sig">Piano · Singer</div></div>
+  <div class="keys"></div>
+</header>
+
+<div class="facts"><div class="wrap">
+  <div class="fact reveal"><b>16</b><span>лет преподаю</span></div>
+  <div class="fact reveal"><b>3–60</b><span>возраст моих учеников</span></div>
+  <div class="fact reveal"><b>2016</b><span>консерватория им. Римского-Корсакова, затем аспирантура</span></div>
+  <div class="fact reveal"><b>Online</b><span>ученики в Европе, США, ОАЭ и Канаде</span></div>
+</div></div>
+
+<section id="about"><div class="wrap about">
+  <div class="pics reveal"><img class="a" src="img/petrof.jpg" alt="За роялем"><img class="b" src="img/hands.jpg" alt="Руки на клавишах"></div>
+  <div class="reveal">
+    <div class="eyebrow">Обо мне</div>
+    <h2>Музыка — моя <em>основная</em> работа и радость</h2>
+    <p>Окончила фортепианный факультет Петербургской консерватории у профессора Е. А. Муриной и аспирантуру у профессора И. А. Шараповой. Выступаю в Филармонии, пою и играю в симфоническом рок-оркестре, пишу песни и руковожу детским коллективом.</p>
+    <p>Ко мне часто приводят детей, у которых прошлый опыт отбил интерес к музыке. Я возвращаю этот интерес: бережно, через понимание и удовольствие от игры.</p>
+    <div class="quote">«Влюбляю в занятия фортепиано. Мои ученики понимают материал, а не зубрят».</div>
+    <div class="creds">
+      <div>Концертный исполнитель, выступления в Филармонии им. Шостаковича</div>
+      <div>Солистка симфонического рок-оркестра Premier Orchestra</div>
+      <div>Автор песен и руководитель детского коллектива «Фонтан.Чик»</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="who" id="who"><div class="wrap">
+  <div class="eyebrow reveal">Кому подойдут занятия</div>
+  <h2 class="reveal">С нуля, для себя <em>или к экзамену</em></h2>
+  <div class="cards">
+    <div class="card reveal"><div class="n">I</div><h3>Дети от 3 лет</h3><p>Первое знакомство с инструментом через игру. А если ребёнок уже «наигрался» в музыкалке и потерял интерес, помогу полюбить музыку заново.</p><div class="tag">дети и школьники</div></div>
+    <div class="card reveal"><div class="n">II</div><h3>Взрослые с нуля</h3><p>Никогда не поздно. Начнём с того, что хочется сыграть именно вам, и разберёмся в нотах по ходу, без скучной теории ради теории.</p><div class="tag">для себя</div></div>
+    <div class="card reveal"><div class="n">III</div><h3>Поступление и экзамены</h3><p>«Скорая помощь», когда срочно нужно подготовиться. Учу запоминать текст через анализ, а не через рефлексы, поэтому на сцене он не «вылетает».</p><div class="tag">подготовка</div></div>
+    <div class="card reveal"><div class="n">IV</div><h3>Вокал</h3><p>Эстрадный вокал и постановка голоса. Можно совмещать с фортепиано и петь под собственный аккомпанемент.</p><div class="tag">голос</div></div>
+  </div>
+</div></section>
+
+<section id="method"><div class="wrap method">
+  <div class="side reveal">
+    <div class="eyebrow">Как я учу</div>
+    <h2>Понимать, а не <em>зубрить</em></h2>
+    <img src="img/grand2.jpg" alt="Ярослава за роялем">
+  </div>
+  <div class="steps">
+    <div class="step reveal"><div class="num">01</div><div><h4>Знакомство</h4><p>На первом уроке разбираемся, что вам интересно, какой у вас опыт и куда хочется прийти. Подбираю направление и репертуар.</p></div></div>
+    <div class="step reveal"><div class="num">02</div><div><h4>Руки и посадка</h4><p>Ставлю руки так, чтобы пальцы «бегали» и не уставали. Свобода в теле — основа красивого звука.</p></div></div>
+    <div class="step reveal"><div class="num">03</div><div><h4>Слух и грамота</h4><p>Ноты, ритм и гармонию объясняю понятно и сразу на музыке, которую вы играете.</p></div></div>
+    <div class="step reveal"><div class="num">04</div><div><h4>Текст через анализ</h4><p>Учим произведение через понимание его устройства. Так оно запоминается надолго и не теряется от волнения.</p></div></div>
+    <div class="step reveal"><div class="num">05</div><div><h4>Удовольствие от игры</h4><p>Главное — чтобы хотелось садиться за инструмент. Поэтому мои ученики всегда получают удовольствие от уроков.</p></div></div>
+  </div>
+</div></section>
+
+<section class="stage"><img src="img/stage.jpg" alt="Концерт с оркестром"><div class="wrap">
+  <div class="eyebrow reveal">Сцена</div>
+  <h2 class="reveal">Учитель, который <em>сам выходит на сцену</em></h2>
+  <div class="row">
+    <div class="reveal"><b>Филармония</b><span>Камерные программы в Малом зале им. Глинки</span></div>
+    <div class="reveal"><b>Premier Orchestra</b><span>Солистка симфонического рок-оркестра: вокал и клавишные</span></div>
+    <div class="reveal"><b>Свои песни</b><span>Пишу песни и инструментальную музыку, руковожу детским коллективом</span></div>
+  </div>
+</div></section>
+
+<section id="video"><div class="wrap">
+  <div class="vhead"><div><div class="eyebrow reveal">Видео</div><h2 class="reveal">Послушайте, <em>как это звучит</em></h2></div><a class="btn ghost reveal" href="https://www.instagram.com/serdobolskaia/" target="_blank">Все видео в Instagram</a></div>
+  <div class="vids">
+    <a class="vid reveal" href="https://www.instagram.com/serdobolskaia/reel/DRuN21SCn3e/" target="_blank"><img src="img/petrof.jpg" alt=""><div class="play">▶</div><div class="cap"><b>Рояль Petrof</b><span>4 500 просмотров</span></div></a>
+    <a class="vid reveal" href="https://www.instagram.com/serdobolskaia/reel/DZcrr-4q5MC/" target="_blank"><img src="img/grand1.jpg" alt=""><div class="play">▶</div><div class="cap"><b>Играю по нотам с листа</b><span>4 300 просмотров</span></div></a>
+    <a class="vid reveal" href="https://www.instagram.com/serdobolskaia/reel/Dga5HfIRvZx/" target="_blank"><img src="img/vocal.jpg" alt=""><div class="play">▶</div><div class="cap"><b>Вокал</b><span>эстрадный вокал</span></div></a>
+    <a class="vid reveal" href="https://www.instagram.com/serdobolskaia/reel/Dah1bntCeb9/" target="_blank"><img src="img/hands.jpg" alt=""><div class="play">▶</div><div class="cap"><b>Упражнение для рук</b><span>мини-урок</span></div></a>
+  </div>
+</div></section>
+
+<section class="prices" id="price"><div class="wrap">
+  <div class="eyebrow reveal">Стоимость</div>
+  <h2 class="reveal">Форматы <em>занятий</em></h2>
+  <div class="plans">
+    <div class="plan reveal"><div class="pt">Начать</div><h3>Пробный урок</h3><p style="color:var(--mut);font-size:14.5px">Знакомимся, слушаю вас и предлагаю план</p><div class="pr" style="font-size:30px">Первая встреча<br><small>стоимость уточню при записи</small></div><ul><li>45 минут</li><li>определяем цель и направление</li><li>без обязательств</li></ul><a class="btn ghost" href="#book">Записаться</a></div>
+    <div class="plan hi reveal"><div class="pt">Основной</div><h3>Индивидуальный урок</h3><p style="color:var(--mut);font-size:14.5px">Фортепиано, вокал или вместе</p><div class="pr">3 500 ₽<small> / 60 минут</small></div><ul><li>программа под ваши цели</li><li>класс с инструментом рядом с вами</li><li>домашние задания и разбор</li></ul><a class="btn gold" href="#book">Выбрать время</a></div>
+    <div class="plan reveal"><div class="pt">Из любой страны</div><h3>Онлайн</h3><p style="color:var(--mut);font-size:14.5px">Для тех, кто живёт не в Петербурге</p><div class="pr">3 500 ₽<small> / 60 минут</small></div><ul><li>видеосвязь и ноты в чате</li><li>ученики в Европе, США, ОАЭ, Канаде</li><li>удобное время по вашему часовому поясу</li></ul><a class="btn ghost" href="#book">Записаться</a></div>
+  </div>
+  <div class="where">
+    <div class="reveal"><i>В</i><div><b>Васильевский остров</b><span>м. Василеостровская, Приморская</span></div></div>
+    <div class="reveal"><i>А</i><div><b>Центр</b><span>м. Адмиралтейская, Садовая</span></div></div>
+    <div class="reveal"><i>⌁</i><div><b>Онлайн</b><span>из любого города и страны</span></div></div>
+  </div>
+</div></section>
+
+<section id="book"><div class="wrap book">
+  <div class="info reveal">
+    <div class="eyebrow">Запись</div>
+    <h2>Выберите <em>удобное время</em></h2>
+    <p>Четыре коротких шага. Я сама подберу свободный класс с инструментом рядом с вами и пришлю подтверждение в Telegram.</p>
+    <a class="tgline" href="https://t.me/yaroslava_serdobolskaia" target="_blank" style="text-decoration:none"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M9.8 15.6l-.4 4.2c.6 0 .8-.3 1.1-.6l2.7-2.5 5.5 4c1 .6 1.7.3 2-1l3.6-16.6c.3-1.5-.5-2-1.5-1.7L1.5 9.5c-1.4.6-1.4 1.4-.2 1.8l5.5 1.7 12.8-8c.6-.4 1.2-.2.7.2"/></svg></div><div><b>Удобнее написать?</b><span>Telegram: отвечаю сама или мой помощник сразу подскажет свободное время</span></div></a>
+  </div>
+  <div class="form reveal" id="form">
+    <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+
+    <div class="q on" data-q="0">
+      <h3>Что хотите изучать?</h3><div class="hint">Можно выбрать одно, совместить — на уроке</div>
+      <div class="ops" data-k="what">
+        <button class="op" data-v="Фортепиано"><b>Фортепиано</b><span>с нуля или продолжить</span></button>
+        <button class="op" data-v="Вокал"><b>Вокал</b><span>эстрадный, постановка голоса</span></button>
+        <button class="op" data-v="Фортепиано и вокал"><b>Фортепиано и вокал</b><span>петь под свой аккомпанемент</span></button>
+        <button class="op" data-v="Подготовка к экзамену"><b>Подготовка к экзамену</b><span>поступление, зачёт, конкурс</span></button>
+      </div>
+    </div>
+
+    <div class="q" data-q="1">
+      <h3>Кто будет заниматься?</h3><div class="hint">Так я подготовлю подходящий первый урок</div>
+      <div class="ops" data-k="who">
+        <button class="op" data-v="Ребёнок 3–6 лет"><b>Ребёнок 3–6 лет</b><span>первое знакомство</span></button>
+        <button class="op" data-v="Школьник"><b>Школьник</b><span>7–17 лет</span></button>
+        <button class="op" data-v="Взрослый с нуля"><b>Взрослый с нуля</b><span>никогда не занимался</span></button>
+        <button class="op" data-v="Взрослый с опытом"><b>Взрослый с опытом</b><span>хочу вернуться к музыке</span></button>
+      </div>
+    </div>
+
+    <div class="q" data-q="2">
+      <h3>Где удобно заниматься?</h3><div class="hint">Подберу класс с инструментом рядом</div>
+      <div class="ops" data-k="where">
+        <button class="op" data-v="Васильевский остров"><b>Васильевский остров</b><span>м. Василеостровская, Приморская</span></button>
+        <button class="op" data-v="Центр, Адмиралтейская"><b>Центр</b><span>м. Адмиралтейская, Садовая</span></button>
+        <button class="op" data-v="Онлайн"><b>Онлайн</b><span>из любой точки мира</span></button>
+        <button class="op" data-v="Не важно"><b>Не важно</b><span>где будет свободно</span></button>
+      </div>
+    </div>
+
+    <div class="q" data-q="3">
+      <h3>День и время</h3><div class="hint">Показаны свободные окна в моём расписании</div>
+      <div class="days" id="days"></div>
+      <div class="slots" id="slots"></div>
+      <div class="room" id="room"></div>
+      <div class="fld"><label>Ваше имя</label><input id="nm" placeholder="Как к вам обращаться"></div>
+      <div class="fld"><label>Telegram или телефон</label><input id="ct" placeholder="@username"></div>
+    </div>
+
+    <div class="q" data-q="4">
+      <div class="done">
+        <div class="ok">✓</div>
+        <h3>Заявка отправлена</h3>
+        <div class="hint">Подтверждение придёт в Telegram в течение нескольких минут</div>
+        <div class="sum" id="sum"></div>
+        <a class="btn gold" href="https://t.me/yaroslava_serdobolskaia" target="_blank">Открыть Telegram</a>
+      </div>
+    </div>
+
+    <div class="nav2" id="nav2"><button class="back" id="back">← Назад</button><button class="btn gold" id="next" disabled>Далее</button></div>
+  </div>
+</div></section>
+
+<section id="faq" style="padding-top:20px"><div class="wrap">
+  <div class="eyebrow reveal" style="text-align:center">Вопросы</div>
+  <h2 class="reveal" style="text-align:center">Частые <em>вопросы</em></h2>
+  <div class="faq">
+    <details class="reveal"><summary>Нужен ли инструмент дома?</summary><p>Для старта достаточно цифрового пианино со взвешенной клавиатурой. Подскажу, какое выбрать под ваш бюджет, чтобы не переплатить.</p></details>
+    <details class="reveal"><summary>С какого возраста можно начинать?</summary><p>Занимаюсь с детьми от 3 лет и со взрослыми любого возраста: моим ученикам от 3 до 60 лет.</p></details>
+    <details class="reveal"><summary>Где проходят занятия?</summary><p>В классах с инструментом на Васильевском острове и в центре у Адмиралтейской. Класс подбираю под ваше время, адрес пришлю вместе с подтверждением.</p></details>
+    <details class="reveal"><summary>Как проходит онлайн-урок?</summary><p>По видеосвязи. Камера сбоку, чтобы я видела руки. Ноты и задания присылаю в чат после урока.</p></details>
+    <details class="reveal"><summary>Можно ли совместить фортепиано и вокал?</summary><p>Да, и это очень полезно: вы научитесь петь под собственный аккомпанемент.</p></details>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="big">Давайте начнём<br><i>с первого урока</i></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn gold" href="#book">Записаться</a><a class="btn ghost" href="https://www.instagram.com/serdobolskaia/" target="_blank">Instagram</a><a class="btn ghost" href="https://t.me/yaroslava_serdobolskaia" target="_blank">Telegram</a></div>
+  <small>© Ярослава Сердобольская · Санкт-Петербург · Демо-версия сайта: форма записи пока показывает пример работы</small>
+</div></footer>
+
+<script>
+// nav
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+// booking
+const A={};let cur=0;const qs=[...document.querySelectorAll('.q')],bars=[...document.querySelectorAll('.prog i')];
+const next=document.getElementById('next'),back=document.getElementById('back'),nav2=document.getElementById('nav2');
+function show(i){cur=i;qs.forEach((q,k)=>q.classList.toggle('on',k===i));bars.forEach((b,k)=>b.classList.toggle('on',k<=i));
+  back.style.visibility=i>0&&i<4?'visible':'hidden';nav2.style.display=i===4?'none':'flex';next.textContent=i===3?'Записаться':'Далее';check();}
+function check(){const k=['what','who','where'][cur];next.disabled=cur<3?!A[k]:!(A.day&&A.slot&&document.getElementById('nm').value.trim()&&document.getElementById('ct').value.trim());}
+document.querySelectorAll('.ops').forEach(g=>g.querySelectorAll('.op').forEach(b=>b.onclick=()=>{g.querySelectorAll('.op').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');A[g.dataset.k]=b.dataset.v;check();setTimeout(()=>{if(cur<3)show(cur+1)},260)}));
+next.onclick=()=>{if(cur<3)show(cur+1);else finish()};back.onclick=()=>show(cur-1);
+document.getElementById('nm').oninput=check;document.getElementById('ct').oninput=check;
+// days & slots (demo)
+const wd=['вс','пн','вт','ср','чт','пт','сб'],times=['10:00','11:30','13:00','14:30','16:00','17:30','19:00','20:30'];
+const daysEl=document.getElementById('days'),slotsEl=document.getElementById('slots'),roomEl=document.getElementById('room');
+const rooms={'Васильевский остров':'класс с роялем у м. Василеостровская','Центр, Адмиралтейская':'класс с пианино у м. Адмиралтейская','Онлайн':'онлайн, ссылку пришлю за час до урока','Не важно':'класс у м. Василеостровская'};
+const base=new Date();base.setHours(12);
+for(let i=1;i<=10;i++){const d=new Date(base);d.setDate(base.getDate()+i);const b=document.createElement('button');b.className='day';b.innerHTML='<small>'+wd[d.getDay()]+'</small><b>'+d.getDate()+'</b>';
+  b.onclick=()=>{daysEl.querySelectorAll('.day').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');A.day=d.toLocaleDateString('ru-RU',{weekday:'long',day:'numeric',month:'long'});A.slot=null;renderSlots(i);check()};daysEl.appendChild(b);}
+function renderSlots(seed){slotsEl.innerHTML='';roomEl.classList.remove('on');times.forEach((t,j)=>{const busy=((seed*7+j*3)%5)<2;const b=document.createElement('button');b.className='slot'+(busy?' busy':'');b.textContent=t;
+  if(!busy)b.onclick=()=>{slotsEl.querySelectorAll('.slot').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');A.slot=t;roomEl.innerHTML='✓ Свободно: <b>'+(rooms[A.where]||rooms['Не важно'])+'</b>';roomEl.classList.add('on');check()};slotsEl.appendChild(b)})}
+function finish(){const s=document.getElementById('sum');s.innerHTML=[['Занятие',A.what],['Кто',A.who],['Где',rooms[A.where]||A.where],['Когда',A.day+', '+A.slot],['Имя',document.getElementById('nm').value]].map(r=>'<div><span>'+r[0]+'</span><b>'+r[1]+'</b></div>').join('');show(4)}
+show(0);
+</script>
+</body>
+</html>
